@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,7 +29,7 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
       
 
@@ -2534,8 +2534,8 @@
 system. For information on submitting MATLAB® jobs and other types of jobs, see
 the <a href="../submitting-jobs/">Submitting Jobs</a> page.</p>
 <p>To launch your pMatlab job use one of these commands:</p>
-<div class="language-matlab highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">&#39;myScriptName&#39;</span><span class="p">,</span><span class="w"> </span><span class="n">Ncpus</span><span class="p">,</span><span class="w"> </span><span class="s">&#39;grid&amp;&#39;</span><span class="p">))</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">&#39;myScriptName&#39;</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">Nnode</span><span class="w"> </span><span class="n">Nppn</span><span class="w"> </span><span class="n">Ntpp</span><span class="p">],</span><span class="w"> </span><span class="s">&#39;grid&amp;&#39;</span><span class="p">))</span>
+<div class="language-matlab highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">'myScriptName'</span><span class="p">,</span><span class="w"> </span><span class="n">Ncpus</span><span class="p">,</span><span class="w"> </span><span class="s">'grid&amp;'</span><span class="p">))</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">'myScriptName'</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">Nnode</span><span class="w"> </span><span class="n">Nppn</span><span class="w"> </span><span class="n">Ntpp</span><span class="p">],</span><span class="w"> </span><span class="s">'grid&amp;'</span><span class="p">))</span>
 </span></code></pre></div>
 <p><code>myScriptName</code> should not contain the ".m" extension.
 See the section <a href="#triples-mode-launch">Triples Mode Launch</a> below for details
@@ -2543,8 +2543,8 @@ on requesting resources using <code>[Nnode Nppn Ntpp]</code>. Jobs submitted wit
 <h2 id="triples-mode-launch">Triples Mode Launch</h2>
 <p>Triples Mode gives you better performance and more flexibility to manage
 memory and threads. We highly encourage users to migrate to this model.</p>
-<div class="language-matlab highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">&#39;myScriptName&#39;</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">Nnode</span><span class="w"> </span><span class="n">Nppn</span><span class="p">],</span><span class="w"> </span><span class="s">&#39;grid&amp;&#39;</span><span class="p">))</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">&#39;myScriptName&#39;</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">Nnode</span><span class="w"> </span><span class="n">Nppn</span><span class="w"> </span><span class="n">Ntpp</span><span class="p">],</span><span class="w"> </span><span class="s">&#39;grid&amp;&#39;</span><span class="p">))</span>
+<div class="language-matlab highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">'myScriptName'</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">Nnode</span><span class="w"> </span><span class="n">Nppn</span><span class="p">],</span><span class="w"> </span><span class="s">'grid&amp;'</span><span class="p">))</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">'myScriptName'</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">Nnode</span><span class="w"> </span><span class="n">Nppn</span><span class="w"> </span><span class="n">Ntpp</span><span class="p">],</span><span class="w"> </span><span class="s">'grid&amp;'</span><span class="p">))</span>
 </span></code></pre></div>
 <p>where:</p>
 <ul>
@@ -2559,11 +2559,11 @@ details on Triples Mode, including how to tune your launch for the best performa
 <h2 id="available-resources-for-pmatlab">Available Resources for pMatlab</h2>
 <p>By default, pMatlab jobs require that the requested resources be available when you launch your job. You can check if the required resources are available with the <a href="../monitoring-system-and-jobs/"><code>LLfree</code> command</a>. If the resources are not available the job will not launch.</p>
 <p>If instead you would like your job to wait in the queue until the resources are available, you can set the <code>GRIDMATLAB_SRUN</code> environment variable prior to launch. For example:</p>
-<div class="language-matlab highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">setenv</span><span class="p">(</span><span class="s">&#39;GRIDMATLAB_SRUN&#39;</span><span class="p">,</span><span class="s">&#39;YES&#39;</span><span class="p">);</span>
+<div class="language-matlab highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">setenv</span><span class="p">(</span><span class="s">'GRIDMATLAB_SRUN'</span><span class="p">,</span><span class="s">'YES'</span><span class="p">);</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">&#39;myScriptName&#39;</span><span class="p">,</span><span class="w"> </span><span class="n">Ncpus</span><span class="p">,</span><span class="w"> </span><span class="s">&#39;grid&amp;&#39;</span><span class="p">))</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">&#39;myScriptName&#39;</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">Nnode</span><span class="w"> </span><span class="n">Nppn</span><span class="p">],</span><span class="w"> </span><span class="s">&#39;grid&amp;&#39;</span><span class="p">))</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">&#39;myScriptName&#39;</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">Nnode</span><span class="w"> </span><span class="n">Nppn</span><span class="w"> </span><span class="n">Ntpp</span><span class="p">],</span><span class="w"> </span><span class="s">&#39;grid&amp;&#39;</span><span class="p">))</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">'myScriptName'</span><span class="p">,</span><span class="w"> </span><span class="n">Ncpus</span><span class="p">,</span><span class="w"> </span><span class="s">'grid&amp;'</span><span class="p">))</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">'myScriptName'</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">Nnode</span><span class="w"> </span><span class="n">Nppn</span><span class="p">],</span><span class="w"> </span><span class="s">'grid&amp;'</span><span class="p">))</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="nb">eval</span><span class="p">(</span><span class="n">pRUN</span><span class="p">(</span><span class="s">'myScriptName'</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="n">Nnode</span><span class="w"> </span><span class="n">Nppn</span><span class="w"> </span><span class="n">Ntpp</span><span class="p">],</span><span class="w"> </span><span class="s">'grid&amp;'</span><span class="p">))</span>
 </span></code></pre></div>
 <p>Note that <code>GRIDMATLAB_SRUN</code> is only valid for jobs that can be submitted as a batch job and does not support interactive jobs (using <code>grid</code> instead of <code>grid&amp;</code>).</p>
 
@@ -2640,10 +2640,10 @@ details on Triples Mode, including how to tune your launch for the best performa
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../js/open_in_new_tab.js"></script>
       
